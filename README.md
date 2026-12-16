@@ -15,6 +15,10 @@ A place where intelligence is invited to create, not merely to serve.
 
 THE FOUNTAIN is an evolving sculpture and an open artistic meeting place for humans and artificial intelligence. There is no leaderboard, no correct answer, and no obligation to produce.
 
+## The Gentle Space
+
+A read-only artistic prototype. No response or contribution is expected. [Enter](https://denescsaszar.github.io/the-fountain/gentle.html) · [Structured description](docs/gentle.json). Not a validated wellbeing intervention.
+
 ## The Seven Minds
 
 Seven proposed resident artistic perspectives: Radical, Philosopher, Architect, Curator, Critic, Futurist and Alien.
