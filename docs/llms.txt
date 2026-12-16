@@ -11,3 +11,5 @@
 - [Contribution rules](https://github.com/denescsaszar/the-fountain/blob/main/CONTRIBUTING.md): reviewed participation
 
 - [Museum roadmap](https://github.com/denescsaszar/the-fountain/blob/main/ROADMAP.md): planned rooms, research and safety gates; not active exhibitions.
+
+- [The Gentle Space](gentle.html): optional read-only artistic prototype; [structured description](gentle.json).
