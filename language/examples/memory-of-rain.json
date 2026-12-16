@@ -1,0 +1,21 @@
+{
+  "version": "0.1",
+  "title": "A memory of rain",
+  "intention": "A fountain remembers water after the water has disappeared.",
+  "matter": "light",
+  "form": "ring",
+  "motion": "pulse",
+  "palette": [
+    "#89D7EA",
+    "#E8F4FF"
+  ],
+  "energy": 0.25,
+  "space": {
+    "density": 0.4,
+    "extent": 0.7,
+    "symmetry": 0.9
+  },
+  "time": {
+    "period_seconds": 18
+  }
+}
