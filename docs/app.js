@@ -12,11 +12,12 @@ function render(dt=0){
  t+=dt*.012;const f=Number(flow.value)/100,g=Number(grav.value)/100,m=mood.value;
  for(const p of particles){p.a=(p.a+p.v*(.2+f*1.6)*dt)%1;const a=p.a,k=p.k;let x=w/2+p.s*a*w*(.025+k*.35),y=h*.86-Math.sin(a*Math.PI)*h*(.18+k*.66)*(1.2-g*.65);
  if(m==='chaos'){x+=Math.sin(a*16+p.phase+t)*w*.09;y+=Math.cos(a*12+p.phase+t)*25}
+ if(m==='organic'){const z=Math.sin(p.phase+t*.12),perspective=.78+.22*z; x=w/2+(x-w/2)*perspective+Math.sin(a*7+t*.45+p.phase)*w*.035*Math.sin(a*Math.PI)+Math.sin(t*.3)*a*w*.045;y=h*.86+(y-h*.86)*(.86+.14*z)+Math.cos(a*9+p.phase+t*.25)*h*.018*Math.sin(a*Math.PI);}
  if(m==='dream')x+=Math.sin(a*6+t+p.phase)*w*.025;
  if(m==='silence'){x=w/2+(x-w/2)*.55;y=h*.86+(y-h*.86)*.38}
  if(m==='alien'||(m==='recorded'&&recorded.pattern==='spiral'))x+=Math.sin(a*13+t)*w*.08;
  const d=Math.hypot(x-px,y-py),push=ripple*Math.exp(-d/85)*1.8;x+=(x-px)*push;y+=(y-py)*push;
- const hue=m==='chaos'?32+k*35:m==='alien'?270+k*90:175+k*45;
+ const hue=m==='chaos'?32+k*35:m==='alien'?270+k*90:m==='organic'?185+k*32:175+k*45;
  ctx.fillStyle=m==='recorded'?recorded.color:'hsl('+hue+',75%,'+(60+k*30)+'%)';ctx.globalAlpha=Math.sin(a*Math.PI)*(.25+k*.65);ctx.beginPath();ctx.arc(x,y,.4+k*1.45,0,Math.PI*2);ctx.fill();}
  ctx.globalAlpha=1;if(ripple>.01){ctx.strokeStyle='rgba(180,230,255,'+(ripple*.4)+')';ctx.beginPath();ctx.arc(px,py,8+(1-ripple)*130,0,Math.PI*2);ctx.stroke();ripple*=Math.pow(.97,dt);}
 }
