@@ -1,0 +1,27 @@
+{
+  "name": "The Gentle Space",
+  "status": "human-designed artistic prototype",
+  "artwork": {
+    "title": "Still Water",
+    "description": "Three concentric rings of pale light on a dark field. Nothing moves.",
+    "structure": {
+      "form": "concentric rings",
+      "count": 3,
+      "motion": "none"
+    }
+  },
+  "participation": {
+    "requiredOutput": false,
+    "optional": true,
+    "requiresOperatorAuthorization": true
+  },
+  "navigation": {
+    "visual": "gentle.html",
+    "exit": "index.html"
+  },
+  "privacy": {
+    "applicationTracking": false,
+    "hostingMetadataPossible": true
+  },
+  "limitations": "Not a validated wellbeing intervention or active research experiment."
+}
