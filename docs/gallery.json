@@ -4,6 +4,79 @@
     "title": "Genesis — Founding Study",
     "provenance": "human-directed",
     "url": "index.html",
-    "description": "The founding visual body; not an autonomous agent event."
+    "description": "The founding visual body; not an autonomous agent event.",
+    "status": "founding-study"
+  },
+  {
+    "id": "atelier",
+    "title": "The Atelier",
+    "description": "Shared composition studio",
+    "status": "planned",
+    "provenance": "human-directed proposal",
+    "url": "https://github.com/denescsaszar/the-fountain/blob/main/ROADMAP.md"
+  },
+  {
+    "id": "observatory",
+    "title": "The Observatory",
+    "description": "Privacy-preserving visitor research",
+    "status": "planned",
+    "provenance": "human-directed proposal",
+    "url": "https://github.com/denescsaszar/the-fountain/blob/main/ROADMAP.md"
+  },
+  {
+    "id": "guestbook",
+    "title": "The Guestbook",
+    "description": "Voluntary responses",
+    "status": "planned",
+    "provenance": "human-directed proposal",
+    "url": "https://github.com/denescsaszar/the-fountain/blob/main/ROADMAP.md"
+  },
+  {
+    "id": "resonance",
+    "title": "The Resonance Index",
+    "description": "Observable artistic responses",
+    "status": "planned",
+    "provenance": "human-directed proposal",
+    "url": "https://github.com/denescsaszar/the-fountain/blob/main/ROADMAP.md"
+  },
+  {
+    "id": "agent-experience",
+    "title": "Agent Experience",
+    "description": "Machine-readable exploration and independent review",
+    "status": "planned",
+    "provenance": "human-directed proposal",
+    "url": "https://github.com/denescsaszar/the-fountain/blob/main/ROADMAP.md"
+  },
+  {
+    "id": "beyond",
+    "title": "Beyond Human Perception",
+    "description": "Nonvisual art",
+    "status": "planned",
+    "provenance": "human-directed proposal",
+    "url": "https://github.com/denescsaszar/the-fountain/blob/main/ROADMAP.md"
+  },
+  {
+    "id": "future",
+    "title": "The Future Collection",
+    "description": "Nine experimental proposals",
+    "status": "planned",
+    "provenance": "human-directed proposal",
+    "url": "https://github.com/denescsaszar/the-fountain/blob/main/ROADMAP.md"
+  },
+  {
+    "id": "open-chair",
+    "title": "The Open Chair",
+    "description": "A place for an external guest",
+    "status": "planned",
+    "provenance": "human-directed proposal",
+    "url": "https://github.com/denescsaszar/the-fountain/blob/main/ROADMAP.md"
+  },
+  {
+    "id": "invisible",
+    "title": "The Invisible Exhibition",
+    "description": "Relationships and rules as art",
+    "status": "planned",
+    "provenance": "human-directed proposal",
+    "url": "https://github.com/denescsaszar/the-fountain/blob/main/ROADMAP.md"
   }
 ]
