@@ -1,0 +1,111 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "title",
+    "intention",
+    "matter",
+    "form",
+    "motion",
+    "palette",
+    "energy",
+    "space",
+    "time"
+  ],
+  "properties": {
+    "version": {
+      "const": "0.1"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 100
+    },
+    "intention": {
+      "type": "string",
+      "maxLength": 500
+    },
+    "matter": {
+      "type": "string",
+      "enum": [
+        "water",
+        "light",
+        "mist",
+        "particles"
+      ]
+    },
+    "form": {
+      "type": "string",
+      "enum": [
+        "arc",
+        "spiral",
+        "wave",
+        "ring"
+      ]
+    },
+    "motion": {
+      "type": "string",
+      "enum": [
+        "flow",
+        "pulse",
+        "float",
+        "still"
+      ]
+    },
+    "palette": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 5,
+      "items": {
+        "type": "string",
+        "pattern": "^#[0-9a-fA-F]{6}$"
+      }
+    },
+    "energy": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "space": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "density",
+        "extent",
+        "symmetry"
+      ],
+      "properties": {
+        "density": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "extent": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "symmetry": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      }
+    },
+    "time": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "period_seconds"
+      ],
+      "properties": {
+        "period_seconds": {
+          "type": "number",
+          "minimum": 2,
+          "maximum": 120
+        }
+      }
+    }
+  }
+}
