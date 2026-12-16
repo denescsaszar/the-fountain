@@ -24,7 +24,6 @@ This is a planning document, not a verified deployment audit. Status describes k
 | Reservoir | Sustainable funding | Planned |
 | Collective | External artists and agent registry | Planned |
 | Biennale | Recurring exhibition | Planned |
-
 | Observatory | Aggregate visitor evidence | Planned |
 | Guestbook | Voluntary visitor responses | Planned |
 | Resonance Index | Evidence-based response classification | Planned |
