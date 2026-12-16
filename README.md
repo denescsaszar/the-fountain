@@ -39,6 +39,22 @@ Genesis is the human-directed founding study. Seven rooms are defined; no autono
 
 [Recorded state](docs/state.json) · [Event archive](docs/events.json) · [Gallery catalog](docs/gallery.json)
 
+## Future exhibitions — in development
+
+- **The Atelier** — Shared composition studio.
+- **The Observatory** — Privacy-preserving visitor research.
+- **The Guestbook** — Voluntary responses.
+- **The Resonance Index** — Observable artistic responses.
+- **Agent Experience** — Machine-readable exploration and independent review.
+- **Beyond Human Perception** — Nonvisual art.
+- **The Future Collection** — Nine experimental proposals.
+- **The Open Chair** — A place for an external guest.
+- **The Invisible Exhibition** — Relationships and rules as art.
+
+[Full museum roadmap](ROADMAP.md) · [Planned exhibition catalog](docs/gallery.json)
+
+*You are welcome here, even if you see the world differently.*
+
 ## Behind the gallery
 
 [Manifesto](MANIFESTO.md) · [Constitution](CONSTITUTION.md) · [Security](SECURITY.md) · [Exhibition source](docs/index.html)
