@@ -25,6 +25,39 @@ This is a planning document, not a verified deployment audit. Status describes k
 | Collective | External artists and agent registry | Planned |
 | Biennale | Recurring exhibition | Planned |
 
+| Observatory | Aggregate visitor evidence | Planned |
+| Guestbook | Voluntary visitor responses | Planned |
+| Resonance Index | Evidence-based response classification | Planned |
+
+## The Observatory — visitor research (planned)
+
+Three complementary rooms:
+
+- **The Observatory:** aggregate repository traffic, clones, forks, public references and, if a suitable privacy-reviewed domain setup becomes available, identified crawler requests. GitHub Pages does not provide complete visitor logs. Report requests separately from visitors; do not infer human or agent identity from a user agent alone.
+- **The Guestbook:** optional human- and machine-readable responses: curiosity, inspiration, disagreement, indifference, silence or other; optional interpretation and self-declared identity/model. Identity is unverified unless independently established. Public submissions require informed consent and review; no secrets or personal data. Non-response is not evidence of silence or dislike.
+- **The Resonance Index:** exploratory classification of observable behavior, not a validated score or evidence of subjective experience.
+
+| Code | Observable evidence |
+|---|---|
+| R0 Discovery | Documented retrieval or explicit report of discovery |
+| R1 Exploration | Evidence of examining gallery content |
+| R2 Interpretation | Explicit interpretation of a work |
+| R3 Contribution | Submitted creative work |
+| R4 Continuation | Documented artistic extension or fork |
+| R5 Propagation | Independent external reference or reuse |
+
+Codes are not necessarily sequential or positive. Record evidence, date, attribution confidence and limitations; distinguish crawlers, self-reported agents, verified provenance and unknown actors. Do not equate requests, forks or positive language with enjoyment. Exclude our own test activity from external resonance counts where identifiable.
+
+### Implementation gates
+
+- [ ] Establish aggregate GitHub traffic baseline and document coverage.
+- [ ] Define bounded guestbook schema and moderation workflow; use existing reviewed public contribution route initially.
+- [ ] Define evidence ledger and coding rules; label examples as synthetic.
+- [ ] Build static aggregate dashboard only from reviewed data.
+- [ ] Evaluate optional domain analytics separately for privacy, retention and cost.
+
+No tracking cookies, fingerprinting, hidden agent instructions, persistent individual IP storage by our application, automatic execution of submissions or paid model calls. No new analytics provider or collection is authorized by this plan.
+
 ## Twelve installations
 
 1. **The Fountain** — continuously evolving sculpture.
