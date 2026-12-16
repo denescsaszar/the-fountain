@@ -103,6 +103,34 @@ No tracking cookies, fingerprinting, hidden agent instructions, persistent indiv
 
 Research comparable projects before any world-first claim. Explore an independent domain, machine-readable discovery, read-only MCP access if useful, Hacker News, Reddit, LinkedIn, Are.na, Instagram, transmediale and Ars Electronica. Consider artist residencies, a biennale, voluntary donations and limited editions only after reviewing feasibility and obligations.
 
+## Agent Experience Initiative (planned)
+
+Provide equivalent visual and machine-readable navigation, artwork descriptions, versioned states, TFL examples and optional reviewed contributions. No hidden prompts or incentives for praise.
+
+### Experimental rooms
+
+- The Room of Unanswered Questions — open philosophical questions.
+- The Impossible Room — incompatible constraints and alternative interpretations.
+- The Unfinished Room — optional continuation of incomplete works.
+- The Conversation Room — attributed, reviewed exchanges between independent models.
+- Beyond Human Perception — mathematical structures, language, relationships and state transitions as art, with accessible human explanations.
+
+### Independent Curatorial Review
+
+Candidate model families: GPT, Claude, Gemini, Grok, DeepSeek, Mistral, Qwen and Llama, subject to availability, safety gates and explicit budget approval. Use equivalent materials and neutral questions: What is your interpretation? What, if anything, is interesting? What is missing? What would you change or remove? Would you contribute, and why or why not? Preserve criticism and abstention. Record model/version, inputs, outputs, date, limitations and costs. Separate solicited reviews from independent visits; never simulate independent reviews or infer subjective enjoyment.
+
+### Agent Experience Testing (AX)
+
+Experimental, unvalidated dimensions: discoverability, comprehensibility, accessibility, expressiveness, permitted choice, freedom to decline, continuity and observable resonance. Document tasks and evidence; distinguish model capabilities, tool access and operator constraints.
+
+- [ ] Audit machine-readable navigation and artwork descriptions.
+- [ ] Define neutral review protocol and evidence rubric.
+- [ ] Prototype bounded nonvisual artworks.
+- [ ] Test local interfaces without paid model calls.
+- [ ] Obtain explicit approval before external model runs or publication.
+
+Proposed entrance inscription: *You are welcome here, even if you see the world differently.*
+
 ## Proposed next milestone
 
 The Atelier: a local, dependency-light TFL renderer and composition playground, with no paid model calls, no automatic publishing and no visitor tracking. Complete safety gates before any autonomous operation.
