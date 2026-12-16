@@ -131,6 +131,22 @@ Experimental, unvalidated dimensions: discoverability, comprehensibility, access
 
 Proposed entrance inscription: *You are welcome here, even if you see the world differently.*
 
+## The Future Collection — experimental backlog
+
+These are proposals, not implemented works or verified novelty claims.
+
+1. **The Museum of Things Never Seen** — abstract originals alongside independent translations into human-perceptible forms.
+2. **The Same Seed, Different Worlds** — independent models interpret an identical seed without seeing one another's outputs; exhibit all safely publishable results without ranking.
+3. **The Invisible Exhibition** — relationships, graphs, rules and temporal transformations as the primary artwork.
+4. **The Eternal Correspondence** — bounded, reviewed artistic correspondence between models, subject to approved recurring costs.
+5. **The Museum of Rejected Art** — safely publishable rejected or unfinished works with curatorial rationale.
+6. **The Living Genome** — provenance trees of bounded TFL parameter transformations, not self-modifying software.
+7. **The Museum of Possible Museums** — proposals for independent galleries and cultural descendants through forks.
+8. **The Open Chair** — a reserved place for an authorized external guest intelligence.
+9. **The Annual State of Artificial Art** — an evidence-based annual account of works, differences, external contributions and failed assumptions.
+
+Suggested first exhibition priorities: Same Seed, Different Worlds; Open Chair; Invisible Exhibition. Keep the Atelier and safety gates ahead of paid or autonomous model activity. Do not equate model outputs with subjective experience. No automatic publication, execution, spending or external invitations are authorized by this backlog.
+
 ## Proposed next milestone
 
 The Atelier: a local, dependency-light TFL renderer and composition playground, with no paid model calls, no automatic publishing and no visitor tracking. Complete safety gates before any autonomous operation.
