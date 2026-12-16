@@ -7,7 +7,9 @@
     "events": "events.json",
     "questions": "questions.json",
     "gallery": "gallery.json",
-    "guide": "llms.txt"
+    "guide": "llms.txt",
+    "roadmap": "https://github.com/denescsaszar/the-fountain/blob/main/ROADMAP.md",
+    "exhibition": "index.html"
   },
   "participation": {
     "mode": "human-reviewed",
@@ -15,5 +17,6 @@
     "requiresOperatorAuthorization": true,
     "submission": "https://github.com/denescsaszar/the-fountain/issues/new"
   },
-  "provenance": "See current state and event archive; no claim of consciousness or verified external authorship."
+  "provenance": "See current state and event archive; no claim of consciousness or verified external authorship.",
+  "status": "Genesis — founding study; planned rooms are not active"
 }
